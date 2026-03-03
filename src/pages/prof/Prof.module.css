@@ -1,0 +1,86 @@
+.page { display: flex; flex-direction: column; gap: 24px; max-width: 900px; }
+.header { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+.title { font-size: 1.6rem; font-weight: 800; margin-bottom: 4px; }
+.sub { color: var(--text2); font-size: 0.9rem; }
+.addBtn { display: flex; align-items: center; gap: 7px; background: var(--accent); color: #000; border: none; border-radius: var(--radius-sm); padding: 10px 20px; font-size: 0.88rem; font-weight: 700; cursor: pointer; font-family: var(--font); transition: all 0.2s; text-decoration: none; }
+.addBtn:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+.statsGrid { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; }
+.statCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 10px; text-decoration: none; transition: all 0.2s; }
+.statCard:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+.statIcon { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; }
+.statVal { font-size: 1.8rem; font-weight: 800; font-family: var(--font-mono); color: var(--text); }
+.statLab { font-size: 0.78rem; color: var(--text2); }
+
+.twoCol { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.cardHeader { padding: 16px 20px; border-bottom: 1px solid var(--border); }
+.cardHeader h3 { font-size: 0.9rem; font-weight: 700; }
+
+.activityList { display: flex; flex-direction: column; padding: 8px 0; }
+.actItem { display: flex; align-items: flex-start; gap: 12px; padding: 10px 20px; }
+.actDot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; margin-top: 5px; }
+.actContent p { font-size: 0.82rem; color: var(--text); line-height: 1.4; }
+.actContent span { font-size: 0.72rem; color: var(--text3); font-family: var(--font-mono); }
+
+.quickList { display: flex; flex-direction: column; padding: 8px 12px; gap: 2px; }
+.quickItem { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); color: var(--text2); font-size: 0.88rem; font-weight: 500; text-decoration: none; transition: all 0.15s; }
+.quickItem:hover { background: var(--surface2); color: var(--text); }
+.quickItem span { flex: 1; }
+
+/* Form */
+.formCard { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 16px; }
+.formCard h3 { font-size: 0.95rem; font-weight: 700; }
+.formGrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 0.8rem; font-weight: 600; color: var(--text2); }
+.input { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 9px 12px; color: var(--text); font-size: 0.88rem; outline: none; font-family: var(--font); transition: border-color 0.2s; width: 100%; }
+.input:focus { border-color: var(--accent); }
+.textarea { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 9px 12px; color: var(--text); font-size: 0.88rem; outline: none; font-family: var(--font); resize: vertical; width: 100%; }
+.textarea:focus { border-color: var(--accent); }
+.formActions { display: flex; gap: 10px; justify-content: flex-end; }
+.cancelBtn { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 9px 20px; color: var(--text2); font-size: 0.85rem; cursor: pointer; font-family: var(--font); }
+.saveBtn { background: var(--accent); color: #000; border: none; border-radius: var(--radius-sm); padding: 9px 20px; font-size: 0.85rem; font-weight: 700; cursor: pointer; font-family: var(--font); }
+
+/* Liste cours/quiz */
+.list { display: flex; flex-direction: column; gap: 10px; }
+.courseItem { display: flex; align-items: center; gap: 16px; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; transition: all 0.2s; }
+.courseItem:hover { border-color: var(--border2); }
+.courseIcon { width: 44px; height: 44px; background: var(--accent-dim); border-radius: var(--radius-sm); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.courseInfo { flex: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.courseTop { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.courseTop h3 { font-size: 0.92rem; font-weight: 700; }
+.pubBadge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 3px; font-family: var(--font-mono); }
+.published { background: var(--green-dim); color: var(--green); border: 1px solid #10b98133; }
+.draft { background: var(--surface3); color: var(--text3); border: 1px solid var(--border); }
+.urgentBadge { font-size: 0.7rem; font-weight: 600; padding: 2px 8px; border-radius: 3px; background: var(--orange-dim); color: var(--orange); border: 1px solid #f59e0b33; }
+.courseMeta { display: flex; gap: 12px; flex-wrap: wrap; }
+.courseMeta span { display: flex; align-items: center; gap: 4px; font-size: 0.75rem; color: var(--text2); font-family: var(--font-mono); }
+.courseActions { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.iconBtn { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 7px 10px; color: var(--text2); cursor: pointer; font-size: 0.78rem; font-weight: 600; display: flex; align-items: center; gap: 4px; transition: all 0.15s; font-family: var(--font); }
+.iconBtn:hover { border-color: var(--border2); color: var(--text); }
+.publishBtn { color: var(--accent) !important; }
+.deleteBtn:hover { background: var(--red-dim) !important; color: var(--red) !important; border-color: var(--red) !important; }
+
+/* Grades */
+.section { display: flex; flex-direction: column; gap: 12px; }
+.sectionTitle { font-size: 0.95rem; font-weight: 700; }
+.gradeItem { display: flex; align-items: center; justify-content: space-between; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px 20px; gap: 16px; }
+.gradeLeft { display: flex; align-items: center; gap: 12px; }
+.gradeAvatar { width: 36px; height: 36px; border-radius: 50%; background: var(--purple-dim); border: 2px solid var(--purple); display: flex; align-items: center; justify-content: center; font-weight: 700; color: var(--purple); flex-shrink: 0; }
+.gradeName { font-size: 0.88rem; font-weight: 700; }
+.gradeExam { font-size: 0.78rem; color: var(--text2); }
+.gradeDate { display: flex; align-items: center; gap: 4px; font-size: 0.72rem; color: var(--text3); font-family: var(--font-mono); margin-top: 2px; }
+.gradeRight { display: flex; align-items: center; gap: 10px; }
+.scoreInput { background: var(--surface2); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 8px 12px; color: var(--text); font-size: 0.88rem; width: 110px; outline: none; font-family: var(--font-mono); text-align: center; }
+.scoreInput:focus { border-color: var(--accent); }
+.gradeBtn { display: flex; align-items: center; gap: 6px; background: var(--green); color: #000; border: none; border-radius: var(--radius-sm); padding: 9px 16px; font-size: 0.82rem; font-weight: 700; cursor: pointer; font-family: var(--font); transition: all 0.2s; white-space: nowrap; }
+.gradeBtn:hover { filter: brightness(1.1); }
+.gradedScore { font-size: 1.2rem; font-weight: 800; font-family: var(--font-mono); }
+
+@media (max-width: 700px) {
+  .statsGrid { grid-template-columns: repeat(2,1fr); }
+  .twoCol { grid-template-columns: 1fr; }
+  .formGrid { grid-template-columns: 1fr; }
+  .courseActions { flex-wrap: wrap; }
+}
